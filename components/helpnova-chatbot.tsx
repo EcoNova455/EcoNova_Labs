@@ -178,7 +178,7 @@ export function HelpNovaChatbot() {
         >
           <MessageCircle className="h-8 w-8 group-hover:animate-bounce" />
           <div className="absolute -top-2 -right-2 w-6 h-6 bg-red-500 rounded-full flex items-center justify-center">
-            <span className="text-white text-xs font-bold animate-pulse">!</span>
+            <span className="text-white text-xs font-bold animate-pulse">🤖</span>
           </div>
         </Button>
       )}
